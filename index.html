@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Modern Course Evaluation & Survey Platform — concept demo by 92 Logics</title>
+<meta name="description" content="Mobile survey, results dashboard and AI themes from comments for course evaluations. Concept demo by 92 Logics. Example data only.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="concept-banner" role="note"><strong>Concept:</strong> modernised replacement for a legacy WebForms screen</div>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="./"><span class="logo" aria-hidden="true">🎓</span><span>Course Surveys <small>concept demo</small></span></a>
+    <div class="tabs" role="tablist" aria-label="Demo screens">
+      <button type="button" role="tab" id="tab-survey" aria-controls="survey" aria-selected="true" tabindex="0">Mobile survey</button>
+      <button type="button" role="tab" id="tab-results" aria-controls="results" aria-selected="false" tabindex="-1">Results dashboard</button>
+    </div>
+  </div>
+</header>
+<main id="main">
+  <div class="wrap page-head">
+    <div>
+      <h1>Course evaluations, modernised</h1>
+      <p class="lead">A phone-friendly survey, a results dashboard, and AI themes drawn from written comments.</p>
+    </div>
+    <span class="chip" title="All names, numbers and records on this page are made up">Example data</span>
+  </div>
+<section class="wrap panel" role="tabpanel" id="survey" aria-labelledby="tab-survey" >
+
+<div class="grid split">
+  <div>
+    <div class="phone" role="group" aria-labelledby="svTitle">
+      <h2 id="svTitle">Course evaluation</h2>
+      <p class="small muted">Example course: Introduction to Design · <span class="chip">Example data</span></p>
+      <form id="svForm">
+        <div id="qs"></div>
+        <label for="svComment">What could improve this course?</label>
+        <textarea id="svComment" placeholder="Your comment (optional)"></textarea>
+        <button type="submit" class="primary big" style="margin-top:.75rem">Submit evaluation</button>
+        <p id="svMsg" role="status" class="small"></p>
+      </form>
+    </div>
+  </div>
+  <div class="card">
+    <h2>Why a mobile survey</h2>
+    <p>Students mostly answer on phones. Large tap targets, one question per block and a single submit button keep completion rates up.</p>
+    <ul><li>Radio groups are labelled as fieldsets.</li><li>Works with keyboard and screen readers.</li><li>Submitted answers update the results dashboard.</li></ul>
+  </div>
+</div>
+
+</section>
+<section class="wrap panel" role="tabpanel" id="results" aria-labelledby="tab-results"  hidden>
+
+<div class="grid g4" id="kpis"></div>
+<div class="grid split" style="margin-top:1rem">
+  <div class="card">
+    <h2>Average score by question <span class="chip">Example data</span></h2>
+    <div class="bars" id="qbars"></div>
+    <h2 style="margin-top:1.25rem">Response distribution (overall)</h2>
+    <div class="bars" id="dist"></div>
+  </div>
+  <div class="card ai">
+    <h2><span class="ai-tag">✦ AI themes</span> From student comments</h2>
+    <button type="button" class="primary small" id="themeBtn">Find themes</button>
+    <div id="themeOut" aria-live="polite" style="margin-top:.6rem"></div>
+    <p class="ai-note">Simulated by matching comments to theme keywords and showing example comments. Administrators review themes before sharing.</p>
+  </div>
+</div>
+
+</section>
+</main>
+<footer class="foot">
+  <p>Concept demo by 92 Logics — <a href="https://www.92logics.com">https://www.92logics.com</a></p>
+  <p class="small">Independent concept with fictional example data. Not affiliated with, and not based on the screens, code or data of, any existing product.</p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
